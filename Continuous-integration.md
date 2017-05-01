@@ -1,4 +1,4 @@
-# Continuous integration
+# Continuous integration [![Build Status](https://travis-ci.org/PudingosLecso/coins-android.svg?branch=master)](https://travis-ci.org/PudingosLecso/coins-android)
 
 Continuous integration was made using [Travis CI](https://travis-ci.org/).
 
