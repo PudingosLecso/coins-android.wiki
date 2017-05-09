@@ -9,3 +9,5 @@ UI test using:
   * Third test: Changing currency to Euro. First navigating to the currency changer page, changing value to Euro, then returning to the mainpage.
 
 These tests covers the features of the Coins android project.
+
+Link for the issue: [Link](https://github.com/PudingosLecso/coins-android/issues/5)
