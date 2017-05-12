@@ -11,4 +11,4 @@ Personal conclusions:
 * It can be hard or close to impossible to implement unit-tests if you are not following MV* pattern or even the OOP concept (model is subject for unit-tests but not view).
 * Therefore unit testing shines if it is an integrated part of the development process (even to the level of TDD) instead of an afterthought.
 * Violating Single-responsibility Principle can very much backfire when it comes to testing.
-* Implementing Andorid UI tests in Travis CI are not a trivia (because of the necessity of an emulator).
+* Implementing Andorid UI tests in Travis CI is not a trivia (because of the necessity of an emulator).
