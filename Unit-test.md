@@ -9,5 +9,5 @@ The SharedPreferences was mocked and all the utility functions are tested at lea
 
 Personal conclusions:
 * It can be hard or close to impossible to implement unit-tests if you are not following MV* pattern or even the OOP concept. (Model is a subject for unit-tests but not view)
-* Unit testing shines if it is an integrated part of the development process (even to the level of TDD) instead of an afterthought.
+* Therefore unit testing shines if it is an integrated part of the development process (even to the level of TDD) instead of an afterthought.
 * UI tests are far from trivial to implement in Travis CI because of the necessity of an Android emulator.
