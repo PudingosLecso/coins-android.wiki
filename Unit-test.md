@@ -7,4 +7,4 @@ The SharedPreferences was mocked and all the utility functions are tested at lea
 
 [The test class](https://github.com/PudingosLecso/coins-android/blob/Zoli/app/src/main/java/com/nothingmagical/coins/PreferencesTest.java) have 100% code coverage of the utility class.
 
-Personal conclusion: It can be hard or close to impossible to implement Unit-tests if you are not following MV* pattern or even the OOP concept. Unit testing shines if it is an integrated part of the development process (even to the level of TDD) instead of an afterthought. 
+Personal conclusion: It can be hard or close to impossible to implement unit-tests if you are not following MV* pattern or even the OOP concept. Unit testing shines if it is an integrated part of the development process (even to the level of TDD) instead of an afterthought. 
