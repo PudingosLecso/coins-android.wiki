@@ -1,4 +1,4 @@
-# Unit testing where appropiate
+# Unit testing
 Only the Preferences (static) class was an appropiate candidate for unit testing.<br/>
 All the other classes are in need of a major architectural overhaul to become unit-testable (and not ui-test), for various reasons.
 
